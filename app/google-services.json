@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "611043369302",
+    "project_id": "namma-skill-d466e",
+    "storage_bucket": "namma-skill-d466e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:611043369302:android:f27d481459d2c0a42936f7",
+        "android_client_info": {
+          "package_name": "com.nammaskill.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "611043369302-ptsicf3jnprrbqe1hgvmjkumnqd8gm0u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.nammaskill.app",
+            "certificate_hash": "1e4e965fd148e6ee1a0621484ba0b99459dcb1d9"
+          }
+        },
+        {
+          "client_id": "611043369302-4v074v8u2msbukijc15cs6b23ougqeab.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8Fkx5qOn110Xum8me5pWWEQwN9VrYwXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "611043369302-4v074v8u2msbukijc15cs6b23ougqeab.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
